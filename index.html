@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Ram Car Wash & Detailing Center</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background-color: #000; color: #fff; }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), 
+                  url('workshop2.jpg') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    header h1 { font-size: 2.5rem; letter-spacing: 1px; }
+    header p { font-size: 1.1rem; margin: 10px 0 20px; }
+
+    .btn {
+      background: #e6b800;
+      color: #000;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover { background: #fff; color: #000; }
+
+    section { padding: 60px 20px; text-align: center; }
+    h2 { font-size: 2rem; margin-bottom: 30px; color: #e6b800; }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .service-card {
+      background: #111;
+      border: 1px solid #333;
+      border-radius: 10px;
+      padding: 20px;
+      transition: 0.3s;
+    }
+    .service-card:hover { transform: scale(1.05); border-color: #e6b800; }
+
+    iframe {
+      width: 100%;
+      height: 350px;
+      border: 0;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      border-top: 1px solid #333;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 1.8rem; }
+      .btn { padding: 10px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shri Ram Car Wash & Detailing Center</h1>
+    <p>Wash by Purified Water • Near Ganesham Hotel, Dhekaha, Rewa (M.P.)</p>
+    <a href="tel:6266785104" class="btn">📞 Call Now</a>
+  </header>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-card">🚗 Exterior Wash</div>
+      <div class="service-card">🧼 Interior Cleaning</div>
+      <div class="service-card">✨ Detailing</div>
+      <div class="service-card">💎 Polishing (2W / 3W / 4W)</div>
+      <div class="service-card">🌀 Vacuuming</div>
+      <div class="service-card">🧴 Foam Wash</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Find Us</h2>
+    <p>Near Ganesham Hotel, Dhekaha, Rewa (M.P.) – 486001</p>
+    <p>📞 <a href="tel:6266785104" style="color:#e6b800;">6266785104</a></p>
+
+    <!-- Google Map Embed -->
+    <iframe 
+      src="https://www.google.com/maps?q=Ganesham%20Hotel%20Rewa%20Madhya%20Pradesh&output=embed">
+    </iframe>
+  </section>
+
+  <footer>
+    © 2025 Shri Ram Car Wash & Detailing Center | Designed with ❤️ in Rewa
+  </footer>
+</body>
+</html>
